@@ -25,15 +25,19 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## AI Red-Teaming & Vulnerability Scanners
 
+- [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated 
 - [Garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner that probes models and endpoints for hallucinations, data leakage, prompt injection, and jailbreaks.
 - [ModelScan](https://github.com/protectai/modelscan) — Open-source scanner for detecting unsafe serialization and code-execution payloads inside ML model weights (Pickle, SavedModel, Keras).
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — Red-teaming and automated security testing suite for LLM prompts, RAG pipelines, and agent tool calls.
 - [PurpleLlama (CyberSecEval & Llama Guard)](https://github.com/meta-llama/PurpleLlama) — Meta's open-source suite for evaluating LLM cybersecurity risks, insecure code generation, and prompt safety.
 - [PyRIT](https://github.com/Azure/PyRIT) — Microsoft's Python Risk Identification Tool for automated generative AI red-teaming and multi-turn adversarial probing.
+- [SkillSpector](https://github.com/NVIDIA/SkillSpector) — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and s
 
 ## Runtime Guardrails & Prompt Injection Defense
 
+- [AiSOC](https://github.com/beenuar/AiSOC) — Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for 
 - [LLM Guard](https://github.com/protectai/llm-guard) — Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
+- [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) — This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET,
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable guardrails engine for constraining agent execution flows and filtering unsafe inputs/outputs.
 - [Rebuff](https://github.com/protectai/rebuff) — Self-hardening prompt injection detector combining heuristics, LLM checks, vector similarity, and canary tokens.
 
