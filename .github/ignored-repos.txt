@@ -1,0 +1,1 @@
+# Add owner/repo slugs or full URLs (one per line) to skip in future automated discovery runs.

@@ -1,0 +1,44 @@
+name: Daily Open-Source Repo Discovery & PR
+
+on:
+  schedule:
+    # Runs daily at 04:00 UTC (09:30 AM IST)
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  discover-and-pr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Discover New Qualifying Open-Source Repositories
+        env:
+          DISCOVERY_MODE: security
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          MIN_STARS: '100'
+          MAX_NEW_PER_RUN: '4'
+        run: node scripts/discover-repos.mjs
+
+      - name: Create Pull Request for Human Review
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          commit-message: 'chore: add newly discovered open-source repositories for review'
+          branch: bot/daily-repo-discovery
+          delete-branch: true
+          title: 'chore: daily open-source repository discovery'
+          body-path: /tmp/discovery-pr-body.md
+          labels: |
+            enhancement
+            automated-discovery
