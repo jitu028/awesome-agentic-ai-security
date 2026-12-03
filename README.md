@@ -2,7 +2,7 @@
 
 > A curated, community-driven list of open-source tools, red-teaming frameworks, runtime defenses, sandboxes, MCP security controls, and DevSecOps scanners for **securing autonomous AI agents, LLM pipelines, and cloud-native infrastructure**.
 
-Contributions are warmly welcome! Please read the [Contribution Guidelines](CONTRIBUTING.md) or [submit a resource via Issue/PR](../../issues/new?template=add-resource.yml).
+Contributions are warmly welcome! Please read the [Contribution Guidelines](CONTRIBUTING.md) or [submit a resource via Issue/PR](https://github.com/jitu028/awesome-agentic-ai-security/issues/new?template=add-resource.yml).
 
 ---
 
