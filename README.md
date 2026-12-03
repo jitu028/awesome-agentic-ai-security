@@ -33,7 +33,6 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## Runtime Guardrails & Prompt Injection Defense
 
-- [Agent Governance SDK (`agent-gov-sdk`)](https://github.com/jitu028/agent-gov-sdk) — In-process Python runtime guardrails (<2ms p95) with session taint tracking ("Lethal Trifecta" defense), SSRF/injection scanning, MCP lockfile pinning, and policy enforcement.
 - [LLM Guard](https://github.com/protectai/llm-guard) — Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable guardrails engine for constraining agent execution flows and filtering unsafe inputs/outputs.
 - [Rebuff](https://github.com/protectai/rebuff) — Self-hardening prompt injection detector combining heuristics, LLM checks, vector similarity, and canary tokens.
