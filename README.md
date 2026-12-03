@@ -1,0 +1,74 @@
+# Awesome Agentic AI Security [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md) [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
+
+> A curated, community-driven list of open-source tools, red-teaming frameworks, runtime defenses, sandboxes, MCP security controls, and DevSecOps scanners for **securing autonomous AI agents, LLM pipelines, and cloud-native infrastructure**.
+
+Contributions are warmly welcome! Please read the [Contribution Guidelines](CONTRIBUTING.md) or [submit a resource via Issue/PR](../../issues/new?template=add-resource.yml).
+
+---
+
+## Contents
+
+- [Threat Modeling & Security Taxonomies](#threat-modeling--security-taxonomies)
+- [AI Red-Teaming & Vulnerability Scanners](#ai-red-teaming--vulnerability-scanners)
+- [Runtime Guardrails & Prompt Injection Defense](#runtime-guardrails--prompt-injection-defense)
+- [Tool Execution & Agent Sandboxing](#tool-execution--agent-sandboxing)
+- [Cloud-Native, Kubernetes & DevSecOps Gates](#cloud-native-kubernetes--devsecops-gates)
+- [Identity, Secrets & Zero-Trust Access](#identity-secrets--zero-trust-access)
+
+---
+
+## Threat Modeling & Security Taxonomies
+
+- [MITRE ATLAS](https://atlas.mitre.org/) — Knowledge base of adversary tactics, techniques, and real-world case studies for AI-enabled systems.
+- [NIST Adversarial Machine Learning Taxonomy (NIST AI 100-2)](https://csrc.nist.gov/pubs/ai/100/2/e2025/final) — Standardized taxonomy and mitigation guidance for evasion, poisoning, privacy, and abuse attacks.
+- [OWASP Top 10 for LLM & Agentic Applications](https://github.com/OWASP/www-project-top-10-for-large-language-model-applications) — Community-driven list of critical security risks including prompt injection, excessive agency, and sensitive data disclosure.
+
+## AI Red-Teaming & Vulnerability Scanners
+
+- [Garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner that probes models and endpoints for hallucinations, data leakage, prompt injection, and jailbreaks.
+- [ModelScan](https://github.com/protectai/modelscan) — Open-source scanner for detecting unsafe serialization and code-execution payloads inside ML model weights (Pickle, SavedModel, Keras).
+- [Promptfoo](https://github.com/promptfoo/promptfoo) — Red-teaming and automated security testing suite for LLM prompts, RAG pipelines, and agent tool calls.
+- [PurpleLlama (CyberSecEval & Llama Guard)](https://github.com/meta-llama/PurpleLlama) — Meta's open-source suite for evaluating LLM cybersecurity risks, insecure code generation, and prompt safety.
+- [PyRIT](https://github.com/Azure/PyRIT) — Microsoft's Python Risk Identification Tool for automated generative AI red-teaming and multi-turn adversarial probing.
+
+## Runtime Guardrails & Prompt Injection Defense
+
+- [Agent Governance SDK (`agent-gov-sdk`)](https://github.com/jitu028/agent-gov-sdk) — In-process Python runtime guardrails (<2ms p95) with session taint tracking ("Lethal Trifecta" defense), SSRF/injection scanning, MCP lockfile pinning, and policy enforcement.
+- [LLM Guard](https://github.com/protectai/llm-guard) — Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
+- [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable guardrails engine for constraining agent execution flows and filtering unsafe inputs/outputs.
+- [Rebuff](https://github.com/protectai/rebuff) — Self-hardening prompt injection detector combining heuristics, LLM checks, vector similarity, and canary tokens.
+
+## Tool Execution & Agent Sandboxing
+
+- [E2B Code Interpreter](https://github.com/e2b-dev/e2b) — Open-source secure cloud sandboxes (Firecracker microVMs) for executing untrusted AI-generated code and agent tools.
+- [Firecracker](https://github.com/firecracker-microvm/firecracker) — Lightweight Virtual Machine Monitor (VMM) for running isolated, multi-tenant agent execution sandboxes.
+- [gVisor](https://github.com/google/gvisor) — Application kernel providing strong container isolation for untrusted agent workloads on Kubernetes and Cloud Run.
+- [Kata Containers](https://github.com/kata-containers/kata-containers) — Lightweight virtual machine containers combining container speed with hardware-enforced VM isolation.
+
+## Cloud-Native, Kubernetes & DevSecOps Gates
+
+- [Checkov](https://github.com/bridgecrewio/checkov) — Static code analysis tool for Terraform, Kubernetes, Dockerfile, and CloudFormation misconfigurations.
+- [Falco](https://github.com/falcosecurity/falco) — Cloud-native runtime security engine detecting anomalous syscalls, container escapes, and unexpected network egress.
+- [Kyverno](https://github.com/kyverno/kyverno) — Kubernetes-native policy engine for validating, mutating, and verifying container image signatures and Pod security.
+- [Tetragon](https://github.com/cilium/tetragon) — eBPF-based security observability and runtime enforcement for Kubernetes pods and agent sidecars.
+- [Trivy](https://github.com/aquasecurity/trivy) — Comprehensive vulnerability, SBOM, secret, and IaC misconfiguration scanner for containers, code repos, and clusters.
+- [TruffleHog](https://github.com/trufflesecurity/trufflehog) — High-signal secret scanner for discovering and verifying leaked API keys and credentials in Git history and CI/CD.
+
+## Identity, Secrets & Zero-Trust Access
+
+- [External Secrets Operator](https://github.com/external-secrets/external-secrets) — Kubernetes operator synchronizing secrets securely from GCP Secret Manager, AWS Secrets Manager, and Vault.
+- [HashiCorp Vault](https://github.com/hashicorp/vault) — Identity-based secrets management, dynamic credentials, and encryption-as-a-service for agents and workloads.
+- [Keycloak](https://github.com/keycloak/keycloak) — Open-source Identity and Access Management (OIDC/OAuth2/RFC 8693 token exchange) for human and non-human principals.
+- [SPIFFE / SPIRE](https://github.com/spiffe/spire) — Cryptographic workload identity attestation for zero-trust agent-to-agent and agent-to-MCP communication.
+
+---
+
+## Contributing
+
+Found an open-source AI security scanner, sandbox, red-teaming framework, or zero-trust tool missing from this list?
+
+1. Fork this repository.
+2. Add your entry in alphabetical order under the relevant section (concise, neutral 1-line description).
+3. Open a Pull Request — automated CI checks will verify link validity and formatting!
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for full details.

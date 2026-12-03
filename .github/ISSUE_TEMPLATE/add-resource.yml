@@ -1,0 +1,33 @@
+name: Suggest a Resource
+description: Propose an open-source repository, standard, or research paper to add to this Awesome list.
+title: "[Resource]: "
+labels: ["enhancement", "good first issue"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project / Resource Name
+      placeholder: e.g. Open Policy Agent (OPA)
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Public Repository or Official URL
+      placeholder: https://github.com/open-policy-agent/opa
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Suggested Section / Category
+      placeholder: e.g. Agent Identity & Policy-as-Code
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Neutral 1-Line Description
+      description: Explain what it does and why it belongs in this list.
+    validations:
+      required: true
