@@ -25,6 +25,8 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## AI Red-Teaming & Vulnerability Scanners
 
+- [AISafetyHot](https://github.com/wuyoscar/AISafetyHot) — AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website
+- [bla](https://github.com/qybaihe/bla) — 🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Bi
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated 
 - [Garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner that probes models and endpoints for hallucinations, data leakage, prompt injection, and jailbreaks.
 - [ModelScan](https://github.com/protectai/modelscan) — Open-source scanner for detecting unsafe serialization and code-execution payloads inside ML model weights (Pickle, SavedModel, Keras).
@@ -35,6 +37,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## Runtime Guardrails & Prompt Injection Defense
 
+- [agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) — The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu
 - [AiSOC](https://github.com/beenuar/AiSOC) — Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for 
 - [LLM Guard](https://github.com/protectai/llm-guard) — Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
 - [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) — This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET,
@@ -54,6 +57,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [Falco](https://github.com/falcosecurity/falco) — Cloud-native runtime security engine detecting anomalous syscalls, container escapes, and unexpected network egress.
 - [Kyverno](https://github.com/kyverno/kyverno) — Kubernetes-native policy engine for validating, mutating, and verifying container image signatures and Pod security.
 - [Tetragon](https://github.com/cilium/tetragon) — eBPF-based security observability and runtime enforcement for Kubernetes pods and agent sidecars.
+- [toolhive](https://github.com/stacklok/toolhive) — ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.
 - [Trivy](https://github.com/aquasecurity/trivy) — Comprehensive vulnerability, SBOM, secret, and IaC misconfiguration scanner for containers, code repos, and clusters.
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) — High-signal secret scanner for discovering and verifying leaked API keys and credentials in Git history and CI/CD.
 
