@@ -32,10 +32,13 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [PurpleLlama (CyberSecEval & Llama Guard)](https://github.com/meta-llama/PurpleLlama) — Meta's open-source suite for evaluating LLM cybersecurity risks, insecure code generation, and prompt safety.
 - [PyRIT](https://github.com/Azure/PyRIT) — Microsoft's Python Risk Identification Tool for automated generative AI red-teaming and multi-turn adversarial probing.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and s
+- [strix](https://github.com/usestrix/strix) — Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
+- [user-scanner](https://github.com/kaifcodec/user-scanner) — 🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyz
 
 ## Runtime Guardrails & Prompt Injection Defense
 
 - [AiSOC](https://github.com/beenuar/AiSOC) — Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for 
+- [iFixAi](https://github.com/ifixai-ai/iFixAi) — Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the age
 - [LLM Guard](https://github.com/protectai/llm-guard) — Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
 - [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) — This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET,
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable guardrails engine for constraining agent execution flows and filtering unsafe inputs/outputs.
@@ -51,6 +54,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 ## Cloud-Native, Kubernetes & DevSecOps Gates
 
 - [Checkov](https://github.com/bridgecrewio/checkov) — Static code analysis tool for Terraform, Kubernetes, Dockerfile, and CloudFormation misconfigurations.
+- [codex-security](https://github.com/openai/codex-security) — OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/pack
 - [Falco](https://github.com/falcosecurity/falco) — Cloud-native runtime security engine detecting anomalous syscalls, container escapes, and unexpected network egress.
 - [Kyverno](https://github.com/kyverno/kyverno) — Kubernetes-native policy engine for validating, mutating, and verifying container image signatures and Pod security.
 - [Tetragon](https://github.com/cilium/tetragon) — eBPF-based security observability and runtime enforcement for Kubernetes pods and agent sidecars.
