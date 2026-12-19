@@ -26,9 +26,11 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 ## AI Red-Teaming & Vulnerability Scanners
 
 - [AISafetyHot](https://github.com/wuyoscar/AISafetyHot) — AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website
+- [akto](https://github.com/akto-api-security/akto) — Akto is the fastest growing AI Security platform for your teams to secure AI agents, MCPs, LLMs, Agent skills, Gen AI apps in your organizat
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated 
 - [Garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner that probes models and endpoints for hallucinations, data leakage, prompt injection, and jailbreaks.
 - [giskard-oss](https://github.com/Giskard-AI/giskard-oss) — 🐢 Open-Source Evaluation & Testing library for LLM Agents
+- [hol-guard](https://github.com/hashgraph-online/hol-guard) — Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, sec
 - [ModelScan](https://github.com/protectai/modelscan) — Open-source scanner for detecting unsafe serialization and code-execution payloads inside ML model weights (Pickle, SavedModel, Keras).
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — Red-teaming and automated security testing suite for LLM prompts, RAG pipelines, and agent tool calls.
 - [PurpleLlama (CyberSecEval & Llama Guard)](https://github.com/meta-llama/PurpleLlama) — Meta's open-source suite for evaluating LLM cybersecurity risks, insecure code generation, and prompt safety.
@@ -46,6 +48,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [coral](https://github.com/withcoral/coral) — Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that w
 - [dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) — dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 - [ECC](https://github.com/affaan-m/ECC) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code
+- [gguf-radar](https://github.com/Root0ne/gguf-radar) — Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) — Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the age
 - [LLM Guard](https://github.com/protectai/llm-guard) — Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
 - [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) — This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET,
@@ -70,6 +73,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [keypaste](https://github.com/notinferred/keypaste) — Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it
 - [Kyverno](https://github.com/kyverno/kyverno) — Kubernetes-native policy engine for validating, mutating, and verifying container image signatures and Pod security.
 - [Tetragon](https://github.com/cilium/tetragon) — eBPF-based security observability and runtime enforcement for Kubernetes pods and agent sidecars.
+- [toolhive](https://github.com/stacklok/toolhive) — ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.
 - [Trivy](https://github.com/aquasecurity/trivy) — Comprehensive vulnerability, SBOM, secret, and IaC misconfiguration scanner for containers, code repos, and clusters.
 - [TruffleHog](https://github.com/trufflesecurity/trufflehog) — High-signal secret scanner for discovering and verifying leaked API keys and credentials in Git history and CI/CD.
 
