@@ -25,12 +25,16 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## AI Red-Teaming & Vulnerability Scanners
 
+- [agent-scan](https://github.com/snyk/agent-scan) — Security scanner for AI agents, MCP servers and agent skills.
+- [agentic_security](https://github.com/msoedov/agentic_security) — Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪
 - [AISafetyHot](https://github.com/wuyoscar/AISafetyHot) — AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website
 - [akto](https://github.com/akto-api-security/akto) — Akto is the fastest growing AI Security platform for your teams to secure AI agents, MCPs, LLMs, Agent skills, Gen AI apps in your organizat
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated 
 - [Garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner that probes models and endpoints for hallucinations, data leakage, prompt injection, and jailbreaks.
 - [giskard-oss](https://github.com/Giskard-AI/giskard-oss) — 🐢 Open-Source Evaluation & Testing library for LLM Agents
 - [ModelScan](https://github.com/protectai/modelscan) — Open-source scanner for detecting unsafe serialization and code-execution payloads inside ML model weights (Pickle, SavedModel, Keras).
+- [pentestagent](https://github.com/GH05TCREW/pentestagent) — PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and penetration testing workflows.
+- [prismor](https://github.com/PrismorSec/prismor) — Control plane for AI agents. Make agents take secure decisions. Observe or HITL approve or Block rogue tool calls before it executes: secret
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — Red-teaming and automated security testing suite for LLM prompts, RAG pipelines, and agent tool calls.
 - [PurpleLlama (CyberSecEval & Llama Guard)](https://github.com/meta-llama/PurpleLlama) — Meta's open-source suite for evaluating LLM cybersecurity risks, insecure code generation, and prompt safety.
 - [PyRIT](https://github.com/Azure/PyRIT) — Microsoft's Python Risk Identification Tool for automated generative AI red-teaming and multi-turn adversarial probing.
