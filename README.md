@@ -41,6 +41,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [PyRIT](https://github.com/Azure/PyRIT) — Microsoft's Python Risk Identification Tool for automated generative AI red-teaming and multi-turn adversarial probing.
 - [PyRIT](https://github.com/microsoft/PyRIT) — Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web U
 - [safe-anything](https://github.com/erkamyaman/safe-anything) — Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats 
+- [secfoo](https://github.com/secfoo-com/secfoo) — The open-source cybersecurity digital worker: an AI security engineer for developers, citizen developers and security teams. Design review, 
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semanti
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and s
 - [strix](https://github.com/usestrix/strix) — Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
@@ -51,6 +52,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 - [agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) — The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu
 - [AiSOC](https://github.com/beenuar/AiSOC) — Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for 
+- [anythingmcp](https://github.com/HelpCode-ai/anythingmcp) — Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Mic
 - [coral](https://github.com/withcoral/coral) — Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that w
 - [dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) — dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 - [ECC](https://github.com/affaan-m/ECC) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code
@@ -66,6 +68,8 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## Tool Execution & Agent Sandboxing
 
+- [ANOLISA](https://github.com/agentic-os-org/ANOLISA) — ANOLISA (Agentic Nexus Operating Layer & Interface System Architecture) - Agentic OS with runtime, security, observability, and Tokenless re
+- [coi](https://github.com/coipond/coi) — Give the agent a machine. Just not yours. Each AI coding agent gets its own isolated machine with root, Docker, and systemd - active defense
 - [E2B Code Interpreter](https://github.com/e2b-dev/e2b) — Open-source secure cloud sandboxes (Firecracker microVMs) for executing untrusted AI-generated code and agent tools.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) — Lightweight Virtual Machine Monitor (VMM) for running isolated, multi-tenant agent execution sandboxes.
 - [gVisor](https://github.com/google/gvisor) — Application kernel providing strong container isolation for untrusted agent workloads on Kubernetes and Cloud Run.
