@@ -65,6 +65,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [Rebuff](https://github.com/protectai/rebuff) — Self-hardening prompt injection detector combining heuristics, LLM checks, vector similarity, and canary tokens.
 - [security-audit-skill](https://github.com/cloudflare/security-audit-skill) — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 - [testzeus-hercules](https://github.com/test-zeus-ai/testzeus-hercules) — Hercules is the world’s first open-source testing agent, enabling UI, API, Security, Accessibility, and Visual validations – all without cod
+- [TxGuard](https://github.com/idioma/txguard) — Open-source pre-sign guardrail for AI agents that simulates unsigned EVM and Solana transactions, detects honeypot tokens and risky approvals, and checks EIP-712 signatures and x402 payment requests before signing.
 
 ## Tool Execution & Agent Sandboxing
 
