@@ -1,7 +1,8 @@
 name: Awesome List Quality & Link Check
 
 on:
-  pull_request:
+  pull_request_review:
+    types: [submitted]
   push:
     branches:
       - main
@@ -11,9 +12,18 @@ on:
 
 jobs:
   check-links:
+    if: |
+      github.event_name != 'pull_request_review' || (
+        github.event.review.state == 'approved' &&
+        github.event.review.user.login == github.repository_owner &&
+        github.event.pull_request.state == 'open' &&
+        !github.event.pull_request.draft
+      )
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'pull_request_review' && format('refs/pull/{0}/merge', github.event.pull_request.number) || github.ref }}
       - name: Check Markdown Links
         uses: lycheeverse/lychee-action@v2
         with:
