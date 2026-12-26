@@ -31,10 +31,12 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [akto](https://github.com/akto-api-security/akto) — Akto is the fastest growing AI Security platform for your teams to secure AI agents, MCPs, LLMs, Agent skills, Gen AI apps in your organizat
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated 
 - [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) — Open-source autonomous AI penetration testing: 50 specialist agents for web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM, wit
+- [DockSec](https://github.com/OWASP/DockSec) — AI-powered Docker security scanner that explains vulnerabilities in plain English. An OWASP Lab Project.
 - [Garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner that probes models and endpoints for hallucinations, data leakage, prompt injection, and jailbreaks.
 - [giskard-oss](https://github.com/Giskard-AI/giskard-oss) — 🐢 Open-Source Evaluation & Testing library for LLM Agents
 - [hol-guard](https://github.com/hashgraph-online/hol-guard) — Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, sec
 - [ModelScan](https://github.com/protectai/modelscan) — Open-source scanner for detecting unsafe serialization and code-execution payloads inside ML model weights (Pickle, SavedModel, Keras).
+- [Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) — Open-source autonomous AI pentester (the open-source XBOW alternative). A swarm of recon, exploit and report agents tests web apps and REST/
 - [pentestagent](https://github.com/GH05TCREW/pentestagent) — PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and penetration testing workflows.
 - [prismor](https://github.com/PrismorSec/prismor) — Control plane for AI agents. Make agents take secure decisions. Observe or HITL approve or Block rogue tool calls before it executes: secret
 - [Promptfoo](https://github.com/promptfoo/promptfoo) — Red-teaming and automated security testing suite for LLM prompts, RAG pipelines, and agent tool calls.
@@ -60,10 +62,12 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) — dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 - [ECC](https://github.com/affaan-m/ECC) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) — Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the age
+- [lean-ctx](https://github.com/yvgude/lean-ctx) — LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect r
 - [LLM Guard](https://github.com/protectai/llm-guard) — Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
 - [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) — This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET,
 - [nasiko](https://github.com/Nasiko-Labs/nasiko) — The Open Runtime for AI Agents
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable guardrails engine for constraining agent execution flows and filtering unsafe inputs/outputs.
+- [pipelock](https://github.com/pipelab-org/pipelock) — Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF
 - [powercontext](https://github.com/oceanbase/powercontext) — A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Trac
 - [Rebuff](https://github.com/protectai/rebuff) — Self-hardening prompt injection detector combining heuristics, LLM checks, vector similarity, and canary tokens.
 - [security-audit-skill](https://github.com/cloudflare/security-audit-skill) — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
