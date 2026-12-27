@@ -2,9 +2,9 @@
 
 | Status         | Count |
 |----------------|-------|
-| 🔍 Total       | 86    |
-| 🔗 Unique      | 84    |
-| ✅ Successful  | 86    |
+| 🔍 Total       | 91    |
+| 🔗 Unique      | 89    |
+| ✅ Successful  | 91    |
 | ⏳ Timeouts    | 0     |
 | 🔀 Redirected  | 4     |
 | 👻 Excluded    | 0     |
@@ -21,4 +21,4 @@
 * https://github.com/jitu028/awesome-agentic-ai-security/issues/new?template=add-resource.yml --[302]--> https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fjitu028%2Fawesome-agentic-ai-security%2Fissues%2Fnew%3Ftemplate%3Dadd-resource.yml
 * https://github.com/NVIDIA/NeMo-Guardrails --[301]--> https://github.com/NVIDIA-NeMo/Guardrails
 
-[Full Github Actions output](https://github.com/jitu028/awesome-agentic-ai-security/actions/runs/51937028833?check_suite_focus=true)
+[Full Github Actions output](https://github.com/jitu028/awesome-agentic-ai-security/actions/runs/52098250082?check_suite_focus=true)
