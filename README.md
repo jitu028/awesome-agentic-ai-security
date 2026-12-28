@@ -66,10 +66,12 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) — Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the age
 - [lean-ctx](https://github.com/yvgude/lean-ctx) — LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect r
 - [LLM Guard](https://github.com/protectai/llm-guard) — Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
+- [lunar](https://github.com/TheLunarCompany/lunar) — lunar.dev: Agent native MCP Gateway for governance and security
 - [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) — This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET,
 - [mcp-security](https://github.com/google/mcp-security) — Open-source tool for agentic AI systems.
 - [nasiko](https://github.com/Nasiko-Labs/nasiko) — The Open Runtime for AI Agents
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable guardrails engine for constraining agent execution flows and filtering unsafe inputs/outputs.
+- [OpenAnt](https://github.com/knostic/OpenAnt) — OpenAnt from Knostic is the leading open source LLM-based vulnerability discovery and remediation product, helping defenders proactively fin
 - [pipelock](https://github.com/pipelab-org/pipelock) — Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF
 - [powercontext](https://github.com/oceanbase/powercontext) — A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Trac
 - [Rebuff](https://github.com/protectai/rebuff) — Self-hardening prompt injection detector combining heuristics, LLM checks, vector similarity, and canary tokens.
@@ -80,6 +82,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 
 ## Tool Execution & Agent Sandboxing
 
+- [agent-security](https://github.com/openJiuwen-ai/agent-security) — agent-security is openJiuwen's defense-in-depth capability repository designed for agents. Through the coordination of multi-layered capabil
 - [ANOLISA](https://github.com/agentic-os-org/ANOLISA) — ANOLISA (Agentic Nexus Operating Layer & Interface System Architecture) - Agentic OS with runtime, security, observability, and Tokenless re
 - [coi](https://github.com/coipond/coi) — Give the agent a machine. Just not yours. Each AI coding agent gets its own isolated machine with root, Docker, and systemd - active defense
 - [E2B Code Interpreter](https://github.com/e2b-dev/e2b) — Open-source secure cloud sandboxes (Firecracker microVMs) for executing untrusted AI-generated code and agent tools.
@@ -107,6 +110,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [External Secrets Operator](https://github.com/external-secrets/external-secrets) — Kubernetes operator synchronizing secrets securely from GCP Secret Manager, AWS Secrets Manager, and Vault.
 - [HashiCorp Vault](https://github.com/hashicorp/vault) — Identity-based secrets management, dynamic credentials, and encryption-as-a-service for agents and workloads.
 - [Keycloak](https://github.com/keycloak/keycloak) — Open-source Identity and Access Management (OIDC/OAuth2/RFC 8693 token exchange) for human and non-human principals.
+- [mcp-inspector](https://github.com/alekseevgrigory/mcp-inspector) — Mcp Inspector is a debugging tool that connects to MCP servers and shows the tools and resources each one exposes.
 - [SPIFFE / SPIRE](https://github.com/spiffe/spire) — Cryptographic workload identity attestation for zero-trust agent-to-agent and agent-to-MCP communication.
 
 ---
