@@ -30,6 +30,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [AISafetyHot](https://github.com/wuyoscar/AISafetyHot) — AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, governance. Website
 - [akto](https://github.com/akto-api-security/akto) — Akto is the fastest growing AI Security platform for your teams to secure AI agents, MCPs, LLMs, Agent skills, Gen AI apps in your organizat
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) — A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated 
+- [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) — Open-source AI-powered offensive security harness for automated penetration testing.
 - [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) — Open-source autonomous AI penetration testing: 50 specialist agents for web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM, wit
 - [DockSec](https://github.com/OWASP/DockSec) — AI-powered Docker security scanner that explains vulnerabilities in plain English. An OWASP Lab Project.
 - [Garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner that probes models and endpoints for hallucinations, data leakage, prompt injection, and jailbreaks.
@@ -43,6 +44,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [PurpleLlama (CyberSecEval & Llama Guard)](https://github.com/meta-llama/PurpleLlama) — Meta's open-source suite for evaluating LLM cybersecurity risks, insecure code generation, and prompt safety.
 - [PyRIT](https://github.com/Azure/PyRIT) — Microsoft's Python Risk Identification Tool for automated generative AI red-teaming and multi-turn adversarial probing.
 - [PyRIT](https://github.com/microsoft/PyRIT) — Open-source AI red teaming toolkit from Microsoft. Test generative AI systems with automated scans, adaptive multi-turn attacks, and a web U
+- [redcell](https://github.com/martian56/redcell) — AI red-team platform. Autonomous LLM agents run a penetration test end to end inside a Kali container and write the report. LangGraph plan/a
 - [safe-anything](https://github.com/erkamyaman/safe-anything) — Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats 
 - [secfoo](https://github.com/secfoo-com/secfoo) — The open-source cybersecurity digital worker: an AI security engineer for developers, citizen developers and security teams. Design review, 
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semanti
@@ -65,6 +67,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [lean-ctx](https://github.com/yvgude/lean-ctx) — LeanCTX is the Context Gateway for AI Systems. Select task-relevant context, apply supported controls, connect local knowledge and inspect r
 - [LLM Guard](https://github.com/protectai/llm-guard) — Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
 - [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners) — This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET,
+- [mcp-security](https://github.com/google/mcp-security) — Open-source tool for agentic AI systems.
 - [nasiko](https://github.com/Nasiko-Labs/nasiko) — The Open Runtime for AI Agents
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA/NeMo-Guardrails) — Programmable guardrails engine for constraining agent execution flows and filtering unsafe inputs/outputs.
 - [pipelock](https://github.com/pipelab-org/pipelock) — Open-source AI agent firewall for MCP security and agent egress. Scans mediated HTTP, MCP, A2A, and WebSocket traffic for exfiltration, SSRF
@@ -93,6 +96,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [Falco](https://github.com/falcosecurity/falco) — Cloud-native runtime security engine detecting anomalous syscalls, container escapes, and unexpected network egress.
 - [keypaste](https://github.com/notinferred/keypaste) — Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it
 - [Kyverno](https://github.com/kyverno/kyverno) — Kubernetes-native policy engine for validating, mutating, and verifying container image signatures and Pod security.
+- [ship-safe](https://github.com/asamassekou10/ship-safe) — The independent security agent for AI-written software. Finds issues, investigates whether they are real, and shows you the evidence. Determ
 - [Tetragon](https://github.com/cilium/tetragon) — eBPF-based security observability and runtime enforcement for Kubernetes pods and agent sidecars.
 - [toolhive](https://github.com/stacklok/toolhive) — ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.
 - [Trivy](https://github.com/aquasecurity/trivy) — Comprehensive vulnerability, SBOM, secret, and IaC misconfiguration scanner for containers, code repos, and clusters.
