@@ -51,6 +51,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semanti
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) — Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and s
 - [strix](https://github.com/usestrix/strix) — Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
+- [ToolShield Audit](https://app.toolshield-audit.workers.dev) ([npm](https://www.npmjs.com/package/toolshield-audit)) — Deterministic MCP security scanner with CLI, SARIF, JSON, and stdio MCP server mode.
 - [user-scanner](https://github.com/kaifcodec/user-scanner) — 🕵️‍♂️ (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from a single Email/Username. Analyz
 - [xalgorix](https://github.com/xalgorix/xalgorix) — Open-source AI penetration testing agent that exploit-verifies every finding. Autonomous 22-phase pentests of web apps & APIs with CVSS-scor
 
