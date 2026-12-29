@@ -111,7 +111,6 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [External Secrets Operator](https://github.com/external-secrets/external-secrets) — Kubernetes operator synchronizing secrets securely from GCP Secret Manager, AWS Secrets Manager, and Vault.
 - [HashiCorp Vault](https://github.com/hashicorp/vault) — Identity-based secrets management, dynamic credentials, and encryption-as-a-service for agents and workloads.
 - [Keycloak](https://github.com/keycloak/keycloak) — Open-source Identity and Access Management (OIDC/OAuth2/RFC 8693 token exchange) for human and non-human principals.
-- [mcp-inspector](https://github.com/alekseevgrigory/mcp-inspector) — Mcp Inspector is a debugging tool that connects to MCP servers and shows the tools and resources each one exposes.
 - [SPIFFE / SPIRE](https://github.com/spiffe/spire) — Cryptographic workload identity attestation for zero-trust agent-to-agent and agent-to-MCP communication.
 
 ---
