@@ -33,6 +33,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) — Open-source AI-powered offensive security harness for automated penetration testing.
 - [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) — Open-source autonomous AI penetration testing: 50 specialist agents for web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM, wit
 - [DockSec](https://github.com/OWASP/DockSec) — AI-powered Docker security scanner that explains vulnerabilities in plain English. An OWASP Lab Project.
+- [dsh-purge-safe](https://github.com/CallMeGuLab/dsh-purge-safe) — 正版dsh-purge DeepSeek Harness 破甲 ：默认提示词面向国模，原小码酱，完整开放版，无付费墙，技能库与知识库全含，免费公开。Jailbreak for every model — swap prompts per model. 求 Star 收藏 ⭐
 - [Garak](https://github.com/NVIDIA/garak) — LLM vulnerability scanner that probes models and endpoints for hallucinations, data leakage, prompt injection, and jailbreaks.
 - [giskard-oss](https://github.com/Giskard-AI/giskard-oss) — 🐢 Open-Source Evaluation & Testing library for LLM Agents
 - [hol-guard](https://github.com/hashgraph-online/hol-guard) — Save up to 70% on your token spend and secure your AI Agent with an open-source antivirus and firewall for AI agents: block risky tools, sec
@@ -60,6 +61,7 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [AiSOC](https://github.com/beenuar/AiSOC) — Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for 
 - [anythingmcp](https://github.com/HelpCode-ai/anythingmcp) — Enterprise Agent Harness & MCP Gateway: connect APIs, databases, file servers and 600+ connectors (SAP, Odoo, Etsy…) to Claude, ChatGPT, Mic
 - [claude-code-ultimate-guide](https://github.com/FlorianBruniaux/claude-code-ultimate-guide) — The most comprehensive Claude Code guide: agentic workflows, hooks, skills, MCP servers, quizzes, and production-ready templates. 430K+ line
+- [clawsec](https://github.com/prompt-security/clawsec) — A complete security skill suite for OpenClaw, Hermes, PicoClaw and NanoClaw agents (and variants). Protect your SOUL.md (etc') with drift de
 - [coral](https://github.com/withcoral/coral) — Execution rails for agents. Equip your AI to work with sensitive enterprise systems. Give agents precise permissions and custom tools that w
 - [dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) — dsh-purge Community · DeepSeek Harness 社区维护版：宿主兼容、状态诊断、提示词管理、更新与本机备份回滚。基于小杨 / YuJunZhiXue 的 dsh-purge。
 - [ECC](https://github.com/affaan-m/ECC) — The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code
@@ -76,6 +78,8 @@ Contributions are warmly welcome! Please read the [Contribution Guidelines](CONT
 - [powercontext](https://github.com/oceanbase/powercontext) — A powerful context manager for AI agents and harnesses, Saving tokens(25% ~ 90%), Multi-agent collaboration, Self-improvement, Security(Trac
 - [Rebuff](https://github.com/protectai/rebuff) — Self-hardening prompt injection detector combining heuristics, LLM checks, vector similarity, and canary tokens.
 - [security-audit-skill](https://github.com/cloudflare/security-audit-skill) — A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+- [sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) — Official SonarQube MCP Server for code quality and security in AI agents
+- [squadra](https://github.com/dagoSte/squadra) — Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independ
 - [testzeus-hercules](https://github.com/test-zeus-ai/testzeus-hercules) — Hercules is the world’s first open-source testing agent, enabling UI, API, Security, Accessibility, and Visual validations – all without cod
 - [TxGuard](https://github.com/idioma/txguard) — Open-source pre-sign guardrail for AI agents that simulates unsigned EVM and Solana transactions, detects honeypot tokens and risky approvals, and checks EIP-712 signatures and x402 payment requests before signing.
 - [tirith](https://github.com/sheeki03/tirith) — Terminal security for developers and AI agents. Intercepts homograph URLs, pipe-to-shell, ANSI injection, obfuscated payloads, data exfiltra
