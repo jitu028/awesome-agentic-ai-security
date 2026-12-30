@@ -1,0 +1,15 @@
+{
+  "defaultAction": "SCMP_ACT_ERRNO",
+  "architectures": ["SCMP_ARCH_X86_64", "SCMP_ARCH_AARCH64"],
+  "syscalls": [
+    {
+      "names": [
+        "read", "write", "open", "openat", "close", "stat", "fstat", "lstat",
+        "mmap", "mprotect", "munmap", "brk", "rt_sigaction", "rt_sigprocmask",
+        "ioctl", "access", "getpid", "exit", "exit_group", "futex", "clock_gettime",
+        "getrandom", "fcntl", "dup", "dup2", "pipe", "pipe2", "wait4"
+      ],
+      "action": "SCMP_ACT_ALLOW"
+    }
+  ]
+}

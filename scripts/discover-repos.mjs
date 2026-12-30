@@ -24,13 +24,27 @@ const PR_BODY_PATH = '/tmp/discovery-pr-body.md';
 const QUERIES =
   MODE === 'security'
     ? [
-        'ai-security OR llm-security OR agent-security stars:>=80 archived:false fork:false',
-        'prompt-injection OR mcp-security OR ai-red-teaming stars:>=80 archived:false fork:false',
+        '(ai-security OR llm-security OR agent-security) stars:>=80 archived:false fork:false',
+        '(prompt-injection OR mcp-security OR ai-red-teaming) stars:>=80 archived:false fork:false',
+        '(sandbox OR devsecops OR model-security) (ai OR llm OR agent) stars:>=80 archived:false fork:false',
       ]
     : [
-        'ai-governance OR agent-governance OR llm-guardrails stars:>=80 archived:false fork:false',
-        'llm-evaluation OR policy-as-code ai stars:>=80 archived:false fork:false',
+        '(ai-governance OR agent-governance OR llm-guardrails OR ai-compliance) stars:>=80 archived:false fork:false',
+        '(llm-evaluation OR agent-evaluation OR ai-observability OR llm-tracing) stars:>=80 archived:false fork:false',
       ];
+
+const RELEVANCE_REGEX =
+  MODE === 'security'
+    ? /security|red.?team|pentest|prompt.?injection|jailbreak|sandbox|zero.?trust|guardrail|scanner|vulnerability|adversarial|mcp|ebpf|falco|trivy|secret|exfiltrat/i
+    : /governance|policy|guardrail|compliance|audit|lineage|provenance|eval|benchmark|observab|trace|telemetry|privacy|pii|redact|identity|spiffe|cedar|opa|rego|rbac|rebac|risk|safety|trust|gateway/i;
+
+const EXCLUDE_REGEX =
+  /video.?edit|clipping|game.?agent|spy.?satellite|geopolitics|music|podcast|notepad|css|design.?vocabulary|diffusion|求\s*Star|破甲/i;
+
+function isRelevant(repo) {
+  const text = `${repo.name} ${repo.description || ''} ${(repo.topics || []).join(' ')}`;
+  return RELEVANCE_REGEX.test(text) && !EXCLUDE_REGEX.test(text);
+}
 
 function pickSection(repo, mode) {
   const text = `${repo.name} ${repo.description || ''} ${(repo.topics || []).join(' ')}`.toLowerCase();
@@ -82,12 +96,15 @@ async function searchGitHub(query) {
 }
 
 function sanitizeDescription(desc) {
-  return (desc || 'Open-source tool for agentic AI systems.')
+  const cleaned = (desc || 'Open-source tool for agentic AI systems.')
     .replace(/\r?\n/g, ' ')
     .replace(/\s+/g, ' ')
     .replace(/[|]/g, '-')
-    .trim()
-    .slice(0, 140);
+    .trim();
+  if (cleaned.length <= 140) return cleaned;
+  const truncated = cleaned.slice(0, 137);
+  const lastSpace = truncated.lastIndexOf(' ');
+  return `${lastSpace > 80 ? truncated.slice(0, lastSpace) : truncated}...`;
 }
 
 function insertAlphabetically(readme, sectionHeading, bulletLine, displayName) {
@@ -153,7 +170,8 @@ async function main() {
         repo.archived ||
         !repo.license ||
         (repo.stargazers_count || 0) < MIN_STARS ||
-        /awesome-/i.test(repo.name)
+        /awesome-/i.test(repo.name) ||
+        !isRelevant(repo)
       ) {
         continue;
       }
@@ -174,7 +192,7 @@ async function main() {
   for (const repo of selected) {
     const section = pickSection(repo, MODE);
     const desc = sanitizeDescription(repo.description);
-    const bullet = `- [${repo.name}](${repo.html_url}) — ${desc}`;
+    const bullet = `- [${repo.name}](${repo.html_url}) - ${desc}`;
     readme = insertAlphabetically(readme, section, bullet, repo.name);
     prRows.push(
       `| [${repo.full_name}](${repo.html_url}) | ⭐ ${repo.stargazers_count} | ${repo.license?.spdx_id || 'Open Source'} | ${section.replace('## ', '')} | ${desc} |`

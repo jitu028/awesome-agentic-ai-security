@@ -1,0 +1,26 @@
+name: Contribute a Security Blueprint
+description: Propose or submit a reusable prompt-injection guard, MCP scanner, sandbox profile, or threat model for blueprints/.
+title: "[Blueprint]: "
+labels: ["enhancement", "good first issue"]
+body:
+  - type: input
+    id: blueprint_name
+    attributes:
+      label: Blueprint Name
+      placeholder: e.g. Falco eBPF Agent Runtime Rule
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: Security Tool / Framework / Standard
+      placeholder: e.g. Falco, Tetragon, Garak, PyRIT, MITRE ATLAS
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What Security Risk Does It Mitigate?
+      description: Describe the attack vector or security control this blueprint addresses.
+    validations:
+      required: true

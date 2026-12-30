@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 🛡️ Awesome Agentic AI Governance (Sister Repo)
+    url: https://github.com/jitu028/awesome-agentic-ai-governance
+    about: Looking for policy-as-code, compliance, lineage, or evaluation tools? Check out our sister repository.
+  - name: 📖 Contribution Guidelines
+    url: https://github.com/jitu028/awesome-agentic-ai-security/blob/main/CONTRIBUTING.md
+    about: Read our formatting, quality, and blueprint guidelines before submitting a PR.

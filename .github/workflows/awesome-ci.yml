@@ -23,7 +23,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          fetch-depth: 0
           ref: ${{ github.event_name == 'pull_request_review' && format('refs/pull/{0}/merge', github.event.pull_request.number) || github.ref }}
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Run awesome-lint
+        run: npx --yes awesome-lint
       - name: Check Markdown Links
         uses: lycheeverse/lychee-action@v2
         with:

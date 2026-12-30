@@ -1,0 +1,19 @@
+# Awesome Agentic AI Security
+
+> Curated directory and starter blueprints for securing autonomous AI agents, MCP servers, and cloud-native LLM infrastructure.
+
+## Quick Links
+- Main Directory: README.md
+- Contribution Guidelines: CONTRIBUTING.md
+- Prompt Injection & Exfil Guard Blueprint: blueprints/prompt-injection-guard/scanner.py
+- MCP Tool Schema Auditor Blueprint: blueprints/mcp-security-scanner/scan_mcp.py
+- Agent Sandbox Seccomp Profile: blueprints/agent-sandbox-seccomp/seccomp-agent.json
+- MITRE ATLAS Threat Model Template: blueprints/mitre-atlas-threat-model/threat-model-template.md
+
+## Categories
+1. Threat Modeling & Security Taxonomies (MITRE ATLAS, NIST AI 100-2, OWASP LLM/Agentic Top 10)
+2. AI Red-Teaming & Vulnerability Scanners (Garak, PyRIT, Promptfoo, PurpleLlama, ModelScan, agent-scan)
+3. Runtime Guardrails & Prompt Injection Defense (LLM Guard, NeMo Guardrails, Pipelock, Rebuff, Tirith)
+4. Tool Execution & Agent Sandboxing (E2B, Firecracker, gVisor, Kata Containers)
+5. Cloud-Native, Kubernetes & DevSecOps Gates (Falco, Tetragon, Kyverno, Trivy, TruffleHog, Checkov)
+6. Identity, Secrets & Zero-Trust Access (SPIFFE/SPIRE, HashiCorp Vault, Keycloak, External Secrets Operator)

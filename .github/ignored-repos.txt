@@ -1,1 +1,11 @@
 # Add owner/repo slugs or full URLs (one per line) to skip in future automated discovery runs.
+CallMeGuLab/dsh-purge-safe
+kingcharleslzy-ai/dsh-purge
+FlorianBruniaux/claude-code-ultimate-guide
+Asymptote-Labs/agent-beacon
+dagoSte/squadra
+test-zeus-ai/testzeus-hercules
+microsoft/mcp-for-beginners
+Nasiko-Labs/nasiko
+oceanbase/powercontext
+Azure/PyRIT

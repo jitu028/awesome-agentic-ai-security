@@ -1,0 +1,24 @@
+name: Report Broken Link or Off-Topic Entry
+description: Help keep this list high-signal by reporting dead links, archived projects, or off-topic entries.
+title: "[Cleanup]: "
+labels: ["good first issue"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Entry Name or URL
+      placeholder: e.g. https://github.com/org/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: reason
+    attributes:
+      label: Issue Type
+      options:
+        - Broken / Dead Link (404)
+        - Archived or Unmaintained Repository
+        - Off-Topic (Not Agentic AI Security)
+        - Duplicate Entry
+        - Commercial / Marketing Spam
+    validations:
+      required: true
