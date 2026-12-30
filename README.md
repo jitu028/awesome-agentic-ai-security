@@ -84,6 +84,7 @@ cd awesome-agentic-ai-security/blueprints
 
 - [agent-scan](https://github.com/snyk/agent-scan) - Security scanner for AI agents, MCP servers, and agent skills.
 - [agentic_security](https://github.com/msoedov/agentic_security) - Agentic LLM vulnerability scanner and AI red-teaming kit.
+- [AI-Infra-Guard](https://github.com/Tencent/AI-Infra-Guard) - A full-stack AI Red Teaming platform securing AI ecosystems via Agent Scan, Skills Scan, MCP scan, AI Infra scan and LLM jailbreak...
 - [AISafetyHot](https://github.com/wuyoscar/AISafetyHot) - Daily AI safety incidents, jailbreaks, prompt injection research, and security papers.
 - [Akto](https://github.com/akto-api-security/akto) - Open-source API and AI security platform for testing AI agents, MCP servers, and LLM endpoints.
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - Red-team skill bundle with 85 security skills and disclosed vulnerability patterns for AI-assisted auditing.
@@ -105,6 +106,7 @@ cd awesome-agentic-ai-security/blueprints
 - [secfoo](https://github.com/secfoo-com/secfoo) - Open-source AI security engineer for automated design reviews and vulnerability checks.
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - Framework for evaluating AI agent skills and plugins with security scanning and quality gates.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills detecting malicious patterns, prompt injection, and data exfiltration.
+- [skylos](https://github.com/duriantaco/skylos) - Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests,...
 - [strix](https://github.com/usestrix/strix) - Open-source AI penetration testing tool to find and fix application vulnerabilities.
 - [ToolShield Audit](https://app.toolshield-audit.workers.dev) - Deterministic MCP security scanner with CLI, SARIF, JSON, and stdio MCP server mode.
 - [user-scanner](https://github.com/kaifcodec/user-scanner) - OSINT email and username reconnaissance suite with native MCP support.
@@ -120,9 +122,11 @@ cd awesome-agentic-ai-security/blueprints
 - [ECC](https://github.com/affaan-m/ECC) - Agent harness optimization and security system with hooks, skills, and verification controls.
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) - Independent auditing framework for verifying AI agent behavior before production execution.
 - [lean-ctx](https://github.com/yvgude/lean-ctx) - Context gateway for AI systems to select task-relevant context and apply security controls.
+- [linger](https://github.com/simplexai-labs/linger) - Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI...
 - [LLM Guard](https://github.com/protectai/llm-guard) - Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
 - [lunar](https://github.com/TheLunarCompany/lunar) - Agent-native MCP gateway for governance, egress control, and security.
 - [mcp-security](https://github.com/google/mcp-security) - Open-source security tooling and MCP integrations from Google.
+- [n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+...
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable guardrails engine for constraining agent execution flows and filtering unsafe inputs/outputs.
 - [OpenAnt](https://github.com/knostic/OpenAnt) - Open-source LLM-based vulnerability discovery and remediation tool for defenders.
 - [pipelock](https://github.com/pipelab-org/pipelock) - Open-source AI agent firewall for MCP security and egress, scanning HTTP, MCP, A2A, and WebSocket traffic for exfiltration and SSRF.
