@@ -112,6 +112,7 @@ cd awesome-agentic-ai-security/blueprints
 
 ## Runtime Guardrails & Prompt Injection Defense
 
+- [Agent Shield Lite](https://github.com/qkrgusdn1/agent-shield-lite) - Deterministic, standard-library-only boundary for Python AI agent tool calls with prompt-injection scanning, policy checks, outbound leak masking, a hash-chained audit ledger, capability tokens, and human approval.
 - [agentic-attack-detections](https://github.com/ThreatDefence/agentic-attack-detections) - Detection rules, IOCs, and cloud decoys for AI agent attack frameworks.
 - [AiSOC](https://github.com/beenuar/AiSOC) - Open-source AI Security Operations Center with alert fusion, LLM-agent triage, and MITRE ATT&CK investigation.
 - [anythingmcp](https://github.com/HelpCode-ai/anythingmcp) - Enterprise agent harness and MCP gateway connecting APIs and databases with centralized access controls.
