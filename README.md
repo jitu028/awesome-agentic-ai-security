@@ -90,6 +90,7 @@ cd awesome-agentic-ai-security/blueprints
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - Red-team skill bundle with 85 security skills and disclosed vulnerability patterns for AI-assisted auditing.
 - [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) - Open-source AI-powered offensive security harness for automated penetration testing.
 - [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) - Autonomous AI penetration testing with specialist agents for web, API, cloud, Kubernetes, and LLM targets.
+- [Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous hacking agent for red-teaming.
 - [DockSec](https://github.com/OWASP/DockSec) - OWASP Lab Project for AI-assisted Docker security scanning and remediation.
 - [Garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanner that probes models and endpoints for hallucinations, data leakage, prompt injection, and jailbreaks.
 - [giskard-oss](https://github.com/Giskard-AI/giskard-oss) - Open-source evaluation and security testing library for LLM agents.
@@ -123,11 +124,9 @@ cd awesome-agentic-ai-security/blueprints
 - [ECC](https://github.com/affaan-m/ECC) - Agent harness optimization and security system with hooks, skills, and verification controls.
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) - Independent auditing framework for verifying AI agent behavior before production execution.
 - [lean-ctx](https://github.com/yvgude/lean-ctx) - Context gateway for AI systems to select task-relevant context and apply security controls.
-- [linger](https://github.com/simplexai-labs/linger) - Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI...
 - [LLM Guard](https://github.com/protectai/llm-guard) - Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
 - [lunar](https://github.com/TheLunarCompany/lunar) - Agent-native MCP gateway for governance, egress control, and security.
 - [mcp-security](https://github.com/google/mcp-security) - Open-source security tooling and MCP integrations from Google.
-- [n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+...
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable guardrails engine for constraining agent execution flows and filtering unsafe inputs/outputs.
 - [OpenAnt](https://github.com/knostic/OpenAnt) - Open-source LLM-based vulnerability discovery and remediation tool for defenders.
 - [pipelock](https://github.com/pipelab-org/pipelock) - Open-source AI agent firewall for MCP security and egress, scanning HTTP, MCP, A2A, and WebSocket traffic for exfiltration and SSRF.
