@@ -90,7 +90,7 @@ cd awesome-agentic-ai-security/blueprints
 - [Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) - Red-team skill bundle with 85 security skills and disclosed vulnerability patterns for AI-assisted auditing.
 - [CyberStrike](https://github.com/CyberStrikeus/CyberStrike) - Open-source AI-powered offensive security harness for automated penetration testing.
 - [Dark-Moon](https://github.com/ASCIT31/Dark-Moon) - Autonomous AI penetration testing with specialist agents for web, API, cloud, Kubernetes, and LLM targets.
-- [Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous Hacking Agent for Red Team
+- [Decepticon](https://github.com/BitterSecurity/Decepticon) - Autonomous hacking agent for red-teaming.
 - [DockSec](https://github.com/OWASP/DockSec) - OWASP Lab Project for AI-assisted Docker security scanning and remediation.
 - [Garak](https://github.com/NVIDIA/garak) - LLM vulnerability scanner that probes models and endpoints for hallucinations, data leakage, prompt injection, and jailbreaks.
 - [giskard-oss](https://github.com/Giskard-AI/giskard-oss) - Open-source evaluation and security testing library for LLM agents.
@@ -121,12 +121,10 @@ cd awesome-agentic-ai-security/blueprints
 - [clawsec](https://github.com/prompt-security/clawsec) - Security skill suite for AI coding agents protecting instruction files with drift detection.
 - [coral](https://github.com/withcoral/coral) - Execution rails for AI agents enforcing precise tool permissions for sensitive enterprise systems.
 - [ECC](https://github.com/affaan-m/ECC) - Agent harness optimization and security system with hooks, skills, and verification controls.
-- [hatamoto](https://github.com/Zen-Labs-Corp/hatamoto) - Hatamoto: a fast, secure, self-hosted CMS in Go, with signed WebAssembly plugins and auto-updates and built in AI analytics
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) - Independent auditing framework for verifying AI agent behavior before production execution.
 - [lean-ctx](https://github.com/yvgude/lean-ctx) - Context gateway for AI systems to select task-relevant context and apply security controls.
 - [linger](https://github.com/simplexai-labs/linger) - Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI...
 - [LLM Guard](https://github.com/protectai/llm-guard) - Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
-- [Lody](https://github.com/LodyAI/Lody) - Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees,...
 - [lunar](https://github.com/TheLunarCompany/lunar) - Agent-native MCP gateway for governance, egress control, and security.
 - [mcp-security](https://github.com/google/mcp-security) - Open-source security tooling and MCP integrations from Google.
 - [n8n](https://github.com/n8n-io/n8n) - Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+...
@@ -136,7 +134,6 @@ cd awesome-agentic-ai-security/blueprints
 - [Rebuff](https://github.com/protectai/rebuff) - Self-hardening prompt injection detector combining heuristics, LLM checks, vector similarity, and canary tokens.
 - [security-audit-skill](https://github.com/cloudflare/security-audit-skill) - Cloudflare coding-agent skill for multi-phase security audits with machine-readable findings.
 - [sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) - Official SonarQube MCP server for code quality and security gates in AI agents.
-- [tapflow](https://github.com/jo-duchan/tapflow) - Open-source, self-hosted iOS and Android app testing for the whole team, on your own Macs. Manual testing in the browser, AI agent...
 - [tirith](https://github.com/sheeki03/tirith) - Terminal security for developers and AI agents intercepting homograph URLs, pipe-to-shell, ANSI injection, and data exfiltration.
 - [TxGuard](https://github.com/idioma/txguard) - Pre-sign guardrail for AI agents simulating EVM and Solana transactions and checking EIP-712 signatures before signing.
 
