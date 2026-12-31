@@ -12,3 +12,5 @@ Azure/PyRIT
 Zen-Labs-Corp/hatamoto
 LodyAI/Lody
 jo-duchan/tapflow
+simplexai-labs/linger
+n8n-io/n8n
