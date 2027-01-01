@@ -122,6 +122,7 @@ cd awesome-agentic-ai-security/blueprints
 - [clawsec](https://github.com/prompt-security/clawsec) - Security skill suite for AI coding agents protecting instruction files with drift detection.
 - [coral](https://github.com/withcoral/coral) - Execution rails for AI agents enforcing precise tool permissions for sensitive enterprise systems.
 - [ECC](https://github.com/affaan-m/ECC) - Agent harness optimization and security system with hooks, skills, and verification controls.
+- [excel-mcp-server](https://github.com/haris-musa/excel-mcp-server) - Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel...
 - [iFixAi](https://github.com/ifixai-ai/iFixAi) - Independent auditing framework for verifying AI agent behavior before production execution.
 - [lean-ctx](https://github.com/yvgude/lean-ctx) - Context gateway for AI systems to select task-relevant context and apply security controls.
 - [LLM Guard](https://github.com/protectai/llm-guard) - Input/output sanitization toolkit detecting prompt injections, toxic content, anonymized PII, and banned topics.
@@ -132,6 +133,7 @@ cd awesome-agentic-ai-security/blueprints
 - [pipelock](https://github.com/pipelab-org/pipelock) - Open-source AI agent firewall for MCP security and egress, scanning HTTP, MCP, A2A, and WebSocket traffic for exfiltration and SSRF.
 - [Rebuff](https://github.com/protectai/rebuff) - Self-hardening prompt injection detector combining heuristics, LLM checks, vector similarity, and canary tokens.
 - [security-audit-skill](https://github.com/cloudflare/security-audit-skill) - Cloudflare coding-agent skill for multi-phase security audits with machine-readable findings.
+- [server](https://github.com/buggregator/server) - One binary. One command. Start debugging. See the errors, mail, HTTP calls, logs, dumps and LLM calls your app sends. No npm, no...
 - [sonarqube-mcp-server](https://github.com/SonarSource/sonarqube-mcp-server) - Official SonarQube MCP server for code quality and security gates in AI agents.
 - [tirith](https://github.com/sheeki03/tirith) - Terminal security for developers and AI agents intercepting homograph URLs, pipe-to-shell, ANSI injection, and data exfiltration.
 - [TxGuard](https://github.com/idioma/txguard) - Pre-sign guardrail for AI agents simulating EVM and Solana transactions and checking EIP-712 signatures before signing.
@@ -149,6 +151,7 @@ cd awesome-agentic-ai-security/blueprints
 
 ## Cloud-Native, Kubernetes & DevSecOps Gates
 
+- [agent-security](https://github.com/solongate/agent-security) - Local-first, open-source security gateway for AI coding agents. Enforce tool-call policies, detect secrets, and audit actions on-device.
 - [Checkov](https://github.com/bridgecrewio/checkov) - Static code analysis tool for Terraform, Kubernetes, Dockerfile, and CloudFormation misconfigurations.
 - [codex-security](https://github.com/openai/codex-security) - OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities.
 - [destructive_command_guard](https://github.com/Dicklesworthstone/destructive_command_guard) - Fast Rust safety hook blocking destructive shell, Git, and filesystem commands before AI coding agents run them.
@@ -167,6 +170,7 @@ cd awesome-agentic-ai-security/blueprints
 - [HashiCorp Vault](https://github.com/hashicorp/vault) - Identity-based secrets management, dynamic credentials, and encryption-as-a-service for agents and workloads.
 - [Keycloak](https://github.com/keycloak/keycloak) - Open-source Identity and Access Management (OIDC/OAuth2/RFC 8693 token exchange) for human and non-human principals.
 - [SPIFFE / SPIRE](https://github.com/spiffe/spire) - Cryptographic workload identity attestation for zero-trust agent-to-agent and agent-to-MCP communication.
+- [ThinkWatch](https://github.com/ThinkWatchProject/ThinkWatch) - Self-hosted AI API and MCP gateway for organizations: SSO and RBAC, per-user identity for MCP tool calls, PII redaction and tool-call...
 
 ---
 
