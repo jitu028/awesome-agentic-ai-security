@@ -2,9 +2,9 @@
 
 | Status         | Count |
 |----------------|-------|
-| 🔍 Total       | 114   |
-| 🔗 Unique      | 114   |
-| ✅ Successful  | 114   |
+| 🔍 Total       | 118   |
+| 🔗 Unique      | 118   |
+| ✅ Successful  | 118   |
 | ⏳ Timeouts    | 0     |
 | 🔀 Redirected  | 5     |
 | 👻 Excluded    | 0     |
@@ -22,4 +22,4 @@
 * https://github.com/jitu028/awesome-agentic-ai-security/issues/new?template=add-resource.yml --[302]--> https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fjitu028%2Fawesome-agentic-ai-security%2Fissues%2Fnew%3Ftemplate%3Dadd-resource.yml
 * https://github.com/jitu028/awesome-agentic-ai-security/issues/new?template=report-issue.yml --[302]--> https://github.com/login?return_to=https%3A%2F%2Fgithub.com%2Fjitu028%2Fawesome-agentic-ai-security%2Fissues%2Fnew%3Ftemplate%3Dreport-issue.yml
 
-[Full Github Actions output](https://github.com/jitu028/awesome-agentic-ai-security/actions/runs/53136903975?check_suite_focus=true)
+[Full Github Actions output](https://github.com/jitu028/awesome-agentic-ai-security/actions/runs/53288802037?check_suite_focus=true)

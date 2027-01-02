@@ -105,6 +105,7 @@ cd awesome-agentic-ai-security/blueprints
 - [redcell](https://github.com/martian56/redcell) - AI red-team platform running autonomous penetration tests inside an isolated Kali container.
 - [safe-anything](https://github.com/erkamyaman/safe-anything) - Static security reviewer for AI-generated code and agent configurations across 9 languages.
 - [secfoo](https://github.com/secfoo-com/secfoo) - Open-source AI security engineer for automated design reviews and vulnerability checks.
+- [skill-scanner](https://github.com/cisco-ai-defense/skill-scanner) - Security Scanner for Agent Skills
 - [SkillEvaluator](https://github.com/NVIDIA/SkillEvaluator) - Framework for evaluating AI agent skills and plugins with security scanning and quality gates.
 - [SkillSpector](https://github.com/NVIDIA/SkillSpector) - Security scanner for AI agent skills detecting malicious patterns, prompt injection, and data exfiltration.
 - [skylos](https://github.com/duriantaco/skylos) - Free, open-source (Apache-2.0) CLI and PR gate that checks what AI coding agents changed before merge: deleted or skipped tests,...
@@ -130,6 +131,7 @@ cd awesome-agentic-ai-security/blueprints
 - [mcp-security](https://github.com/google/mcp-security) - Open-source security tooling and MCP integrations from Google.
 - [NVIDIA NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) - Programmable guardrails engine for constraining agent execution flows and filtering unsafe inputs/outputs.
 - [OpenAnt](https://github.com/knostic/OpenAnt) - Open-source LLM-based vulnerability discovery and remediation tool for defenders.
+- [PDFMathTranslate](https://github.com/PDFMathTranslate/PDFMathTranslate) - [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI...
 - [pipelock](https://github.com/pipelab-org/pipelock) - Open-source AI agent firewall for MCP security and egress, scanning HTTP, MCP, A2A, and WebSocket traffic for exfiltration and SSRF.
 - [Rebuff](https://github.com/protectai/rebuff) - Self-hardening prompt injection detector combining heuristics, LLM checks, vector similarity, and canary tokens.
 - [security-audit-skill](https://github.com/cloudflare/security-audit-skill) - Cloudflare coding-agent skill for multi-phase security audits with machine-readable findings.
@@ -143,6 +145,7 @@ cd awesome-agentic-ai-security/blueprints
 - [agent-security](https://github.com/openJiuwen-ai/agent-security) - Defense-in-depth capability repository for securing autonomous agent tool execution.
 - [ANOLISA](https://github.com/agentic-os-org/ANOLISA) - Agentic OS layer with isolated runtime, security boundaries, and observability.
 - [coi](https://github.com/coipond/coi) - Isolated sandboxed machines for AI coding agents with active defense controls.
+- [cua](https://github.com/trycua/cua) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
 - [E2B Code Interpreter](https://github.com/e2b-dev/e2b) - Open-source secure cloud sandboxes (Firecracker microVMs) for executing untrusted AI-generated code and agent tools.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) - Lightweight Virtual Machine Monitor (VMM) for running isolated, multi-tenant agent execution sandboxes.
 - [gVisor](https://github.com/google/gvisor) - Application kernel providing strong container isolation for untrusted agent workloads on Kubernetes and Cloud Run.
@@ -158,6 +161,7 @@ cd awesome-agentic-ai-security/blueprints
 - [Falco](https://github.com/falcosecurity/falco) - Cloud-native runtime security engine detecting anomalous syscalls, container escapes, and unexpected network egress.
 - [keypaste](https://github.com/notinferred/keypaste) - Local secrets manager on KeePass (KDBX) granting AI agents secret access only upon explicit human approval.
 - [Kyverno](https://github.com/kyverno/kyverno) - Kubernetes-native policy engine for validating, mutating, and verifying container image signatures and Pod security.
+- [megalinter](https://github.com/oxsecurity/megalinter) - 🦙 Lint your whole repository in one command: 66 languages, 22 formats, security, spelling and copy-pastes. In CI, on your machine, or...
 - [ship-safe](https://github.com/asamassekou10/ship-safe) - Independent security agent for auditing AI-written software with deterministic evidence.
 - [Tetragon](https://github.com/cilium/tetragon) - eBPF-based security observability and runtime enforcement for Kubernetes pods and agent sidecars.
 - [toolhive](https://github.com/stacklok/toolhive) - Enterprise-grade platform for securely running and managing Model Context Protocol (MCP) servers.
